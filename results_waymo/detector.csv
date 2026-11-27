@@ -1,0 +1,6 @@
+class,tp,fp,fn,precision,recall
+vehicle,646,122,652,0.8411,0.4977
+pedestrian,92,35,288,0.7244,0.2421
+sign,0,7,0,0.0,
+cyclist,3,4,10,0.4286,0.2308
+all_except_sign,741,161,950,0.8215,0.4382

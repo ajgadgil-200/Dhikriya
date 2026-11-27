@@ -29,5 +29,5 @@ setup(
     description='Headless harness, experiments E1-E6, statistics and figures; run analysis tools.',
     license='MIT',
     tests_require=['pytest'],
-    entry_points={'console_scripts': ['experiments = cogndn_eval.experiments:main', 'export_schedule = cogndn_eval.export_schedule:main', 'analyze_run = cogndn_eval.analyze_run:main', 'make_replay = cogndn_eval.make_replay:main']},
+    entry_points={'console_scripts': ['experiments = cogndn_eval.experiments:main', 'export_schedule = cogndn_eval.export_schedule:main', 'analyze_run = cogndn_eval.analyze_run:main', 'make_replay = cogndn_eval.make_replay:main', 'waymo_eval = cogndn_eval.waymo_eval:main']},
 )

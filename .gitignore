@@ -17,3 +17,10 @@ keys/
 .vscode/
 <module*/
 *.der
+# Waymo Open Dataset: images must not be shared publicly (licence)
+results_waymo/vis/
+results_waymo_test/
+wt640/
+wt640m/
+wt1280/
+waymo/

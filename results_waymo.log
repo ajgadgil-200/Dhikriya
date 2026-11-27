@@ -1,0 +1,120 @@
+20 segments
+[1/20] 10203656353524179475_7625_000_7645_000: 10 frames evaluated
+[2/20] 1024360143612057520_3580_000_3600_000: 20 frames evaluated
+[3/20] 10247954040621004675_2180_000_2200_000: 30 frames evaluated
+[4/20] 10289507859301986274_4200_000_4220_000: 40 frames evaluated
+[5/20] 10335539493577748957_1372_870_1392_870: 50 frames evaluated
+[6/20] 10359308928573410754_720_000_740_000: 60 frames evaluated
+[7/20] 10448102132863604198_472_000_492_000: 70 frames evaluated
+[8/20] 10689101165701914459_2072_300_2092_300: 80 frames evaluated
+[9/20] 1071392229495085036_1844_790_1864_790: 90 frames evaluated
+[10/20] 10837554759555844344_6525_000_6545_000: 100 frames evaluated
+[11/20] 10868756386479184868_3000_000_3020_000: 110 frames evaluated
+[12/20] 11037651371539287009_77_670_97_670: 120 frames evaluated
+[13/20] 11048712972908676520_545_000_565_000: 130 frames evaluated
+[14/20] 1105338229944737854_1280_000_1300_000: 140 frames evaluated
+[15/20] 11356601648124485814_409_000_429_000: 150 frames evaluated
+[16/20] 11387395026864348975_3820_000_3840_000: 160 frames evaluated
+[17/20] 11406166561185637285_1753_750_1773_750: 170 frames evaluated
+[18/20] 11434627589960744626_4829_660_4849_660: 180 frames evaluated
+[19/20] 11450298750351730790_1431_750_1451_750: 190 frames evaluated
+[20/20] 11616035176233595745_3548_820_3568_820: 200 frames evaluated
+{
+  "frames": 200,
+  "detector": {
+    "vehicle": {
+      "tp": 646,
+      "fp": 122,
+      "fn": 652,
+      "precision": 0.8411,
+      "recall": 0.4977
+    },
+    "pedestrian": {
+      "tp": 92,
+      "fp": 35,
+      "fn": 288,
+      "precision": 0.7244,
+      "recall": 0.2421
+    },
+    "sign": {
+      "tp": 0,
+      "fp": 7,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "cyclist": {
+      "tp": 3,
+      "fp": 4,
+      "fn": 10,
+      "precision": 0.4286,
+      "recall": 0.2308
+    },
+    "all_except_sign": {
+      "tp": 741,
+      "fp": 161,
+      "fn": 950,
+      "precision": 0.8215,
+      "recall": 0.4382
+    }
+  },
+  "cognition": {
+    "validity": {
+      "mean": 1.0,
+      "ci95": 0.0,
+      "n": 200
+    },
+    "latency_median_s": 2.386,
+    "latency_p90_s": 3.183,
+    "actions": {
+      "go_straight": 156,
+      "keep_lane": 19,
+      "turn_left": 4,
+      "turn_right": 20,
+      "stop": 1
+    },
+    "caution_when_hazard": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 5
+    },
+    "caution_without_hazard": {
+      "mean": 0.0051,
+      "ci95": 0.0101,
+      "n": 195
+    },
+    "caution_when_driver_braked": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 23
+    },
+    "caution_when_driver_did_not_brake": {
+      "mean": 0.0056,
+      "ci95": 0.0111,
+      "n": 177
+    },
+    "frames_with_hazard_claims": 1,
+    "grounding_vs_yolo": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 1
+    },
+    "grounding_vs_waymo_labels": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 1
+    },
+    "model_needs": {
+      "hazard": 213,
+      "signal": 224,
+      "workzone": 178,
+      "detour": 174,
+      "crosswalk": 58,
+      "scene": 45
+    },
+    "sign_head_needs": {
+      "workzone": 12,
+      "hazard": 21
+    }
+  }
+}

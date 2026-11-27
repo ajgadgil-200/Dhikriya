@@ -6,6 +6,7 @@ redis>=5.0
 ultralytics>=8.2
 scipy>=1.11
 pandas>=2.0
+pyarrow>=14,<18      # Waymo Parquet files (cogndn_eval.waymo_eval); <18 keeps NumPy 1.26 used by ROS Jazzy
 matplotlib>=3.8
 pytest>=7
 flake8>=7
