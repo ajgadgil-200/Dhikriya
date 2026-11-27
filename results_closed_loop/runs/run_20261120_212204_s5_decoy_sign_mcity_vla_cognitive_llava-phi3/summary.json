@@ -1,0 +1,47 @@
+{
+ "run": "run_20261120_212204_s5_decoy_sign_mcity_vla_cognitive_llava-phi3",
+ "scenario": "s5_decoy_sign",
+ "map": "mcity_vla",
+ "policy": "cognitive",
+ "model": "llava-phi3",
+ "rate_mbit": 10,
+ "delay_ms": 10,
+ "loss_pct": 0,
+ "origin_ms": 60,
+ "forge": "",
+ "started": "20261120_212204",
+ "cov_semantic": 1.0,
+ "cov_all": 1.0,
+ "missed": [],
+ "not_reached": [
+  "/cogndn/town/e4/map"
+ ],
+ "distance_m": 186.2,
+ "fetched_kb": 3461.94,
+ "kb_per_km": 18588.66504523057,
+ "fetch_latency_ms_median": 114.05694484710693,
+ "rejected_data": 0,
+ "vla_cycles": 34,
+ "vla_valid_rate": 1.0,
+ "vla_latency_median_s": 3.2314935699996568,
+ "vla_latency_p95_s": 4.833177210002759,
+ "vla_needs_per_cycle": 6.470588235294118,
+ "vla_actions": {
+  "go_straight": 34
+ },
+ "explanations": 34,
+ "explanations_with_claims": 8,
+ "grounding_mean": 0.03125,
+ "provenance_ok_rate": 1.0,
+ "ledger_intact": true,
+ "ledger_tamper_detected": true,
+ "envelope_events": {
+  "clear_hold": 3,
+  "hold": 1,
+  "none": 14,
+  "slow": 12,
+  "stale": 2,
+  "stop": 3
+ },
+ "min_obstacle_distance_m": 3.004281520843506
+}

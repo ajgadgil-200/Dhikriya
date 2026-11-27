@@ -1,0 +1,41 @@
+{
+ "run": "run_20261121_135945_s2_workzone_mcity_vla_cognitive_ocr_llava-phi3",
+ "scenario": "s2_workzone",
+ "map": "mcity_vla",
+ "policy": "cognitive_ocr",
+ "model": "llava-phi3",
+ "rate_mbit": 10,
+ "delay_ms": 10,
+ "loss_pct": 0,
+ "origin_ms": 60,
+ "forge": "",
+ "started": "20261121_135945",
+ "cov_semantic": 1.0,
+ "cov_all": 1.0,
+ "missed": [],
+ "not_reached": [],
+ "distance_m": 207.1,
+ "fetched_kb": 2365.969,
+ "kb_per_km": 11426.285095132669,
+ "fetch_latency_ms_median": 218.6868190765381,
+ "rejected_data": 0,
+ "vla_cycles": 40,
+ "vla_valid_rate": 0.0,
+ "vla_latency_median_s": 0.0,
+ "vla_latency_p95_s": 0.0,
+ "vla_needs_per_cycle": 0.55,
+ "vla_actions": {
+  "keep_lane": 40
+ },
+ "explanations": 40,
+ "explanations_with_claims": 0,
+ "grounding_mean": null,
+ "provenance_ok_rate": 1.0,
+ "ledger_intact": true,
+ "ledger_tamper_detected": true,
+ "envelope_events": {
+  "none": 1,
+  "stale": 1
+ },
+ "min_obstacle_distance_m": Infinity
+}

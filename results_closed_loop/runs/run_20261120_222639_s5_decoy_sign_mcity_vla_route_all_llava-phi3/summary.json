@@ -1,0 +1,33 @@
+{
+ "run": "run_20261120_222639_s5_decoy_sign_mcity_vla_route_all_llava-phi3",
+ "scenario": "s5_decoy_sign",
+ "map": "mcity_vla",
+ "policy": "route_all",
+ "model": "llava-phi3",
+ "rate_mbit": 10,
+ "delay_ms": 10,
+ "loss_pct": 0,
+ "origin_ms": 60,
+ "forge": "",
+ "started": "20261120_222639",
+ "cov_semantic": 1.0,
+ "cov_all": 1.0,
+ "missed": [],
+ "not_reached": [
+  "/cogndn/town/e4/map"
+ ],
+ "distance_m": 197.1,
+ "fetched_kb": 5457.87,
+ "kb_per_km": 27684.588842933787,
+ "fetch_latency_ms_median": 108.02602767944336,
+ "rejected_data": 0,
+ "envelope_events": {
+  "clear_hold": 3,
+  "hold": 1,
+  "none": 8,
+  "slow": 7,
+  "stale": 1,
+  "stop": 3
+ },
+ "min_obstacle_distance_m": 3.0026373863220215
+}

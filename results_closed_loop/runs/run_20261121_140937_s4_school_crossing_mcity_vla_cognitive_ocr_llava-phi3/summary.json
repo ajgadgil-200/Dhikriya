@@ -1,0 +1,47 @@
+{
+ "run": "run_20261121_140937_s4_school_crossing_mcity_vla_cognitive_ocr_llava-phi3",
+ "scenario": "s4_school_crossing",
+ "map": "mcity_vla",
+ "policy": "cognitive_ocr",
+ "model": "llava-phi3",
+ "rate_mbit": 10,
+ "delay_ms": 10,
+ "loss_pct": 0,
+ "origin_ms": 60,
+ "forge": "",
+ "started": "20261121_140937",
+ "cov_semantic": 0.5,
+ "cov_all": 0.9166666666666666,
+ "missed": [
+  "/cogndn/town/x1/signal/straight"
+ ],
+ "not_reached": [],
+ "distance_m": 209.7,
+ "fetched_kb": 2242.963,
+ "kb_per_km": 10696.706517166938,
+ "fetch_latency_ms_median": 97.95498847961426,
+ "rejected_data": 0,
+ "vla_cycles": 39,
+ "vla_valid_rate": 0.0,
+ "vla_latency_median_s": 0.0,
+ "vla_latency_p95_s": 0.0,
+ "vla_needs_per_cycle": 0.9743589743589743,
+ "vla_actions": {
+  "keep_lane": 39
+ },
+ "explanations": 39,
+ "explanations_with_claims": 0,
+ "grounding_mean": null,
+ "provenance_ok_rate": 1.0,
+ "ledger_intact": true,
+ "ledger_tamper_detected": true,
+ "envelope_events": {
+  "clear_hold": 4,
+  "hold": 1,
+  "none": 12,
+  "slow": 9,
+  "stale": 1,
+  "stop": 3
+ },
+ "min_obstacle_distance_m": 3.0059902667999268
+}

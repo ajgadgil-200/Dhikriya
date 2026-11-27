@@ -1,0 +1,30 @@
+{
+ "run": "run_20261120_193547_s0_straight_control_mcity_vla_route_typed_llava-phi3",
+ "scenario": "s0_straight_control",
+ "map": "mcity_vla",
+ "policy": "route_typed",
+ "model": "llava-phi3",
+ "rate_mbit": 10,
+ "delay_ms": 10,
+ "loss_pct": 0,
+ "origin_ms": 60,
+ "forge": "",
+ "started": "20261120_193547",
+ "cov_semantic": null,
+ "cov_all": 1.0,
+ "missed": [],
+ "not_reached": [],
+ "distance_m": 214.3,
+ "fetched_kb": 2237.967,
+ "kb_per_km": 10441.717099352516,
+ "fetch_latency_ms_median": 108.51359367370605,
+ "rejected_data": 0,
+ "envelope_events": {
+  "clear_hold": 3,
+  "none": 22,
+  "slow": 20,
+  "stale": 1,
+  "stop": 3
+ },
+ "min_obstacle_distance_m": 3.003678321838379
+}

@@ -1,0 +1,41 @@
+{
+ "run": "run_20261120_221911_s4_school_crossing_mcity_vla_ondemand_llava-phi3",
+ "scenario": "s4_school_crossing",
+ "map": "mcity_vla",
+ "policy": "ondemand",
+ "model": "llava-phi3",
+ "rate_mbit": 10,
+ "delay_ms": 10,
+ "loss_pct": 0,
+ "origin_ms": 60,
+ "forge": "",
+ "started": "20261120_221911",
+ "cov_semantic": 1.0,
+ "cov_all": 0.16666666666666666,
+ "missed": [
+  "/cogndn/town/m1/map",
+  "/cogndn/town/m2/map",
+  "/cogndn/town/m3/map",
+  "/cogndn/town/m4/map",
+  "/cogndn/town/x1/map",
+  "/cogndn/town/e0/map",
+  "/cogndn/town/e1/map",
+  "/cogndn/town/e2/map",
+  "/cogndn/town/e3/map",
+  "/cogndn/town/e4/map"
+ ],
+ "not_reached": [],
+ "distance_m": 200.1,
+ "fetched_kb": 4839.894,
+ "kb_per_km": 24185.70716886936,
+ "fetch_latency_ms_median": 109.80784893035889,
+ "rejected_data": 0,
+ "envelope_events": {
+  "clear_hold": 3,
+  "none": 12,
+  "slow": 10,
+  "stale": 1,
+  "stop": 3
+ },
+ "min_obstacle_distance_m": 3.0115365982055664
+}

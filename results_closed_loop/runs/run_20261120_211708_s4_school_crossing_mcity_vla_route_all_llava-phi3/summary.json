@@ -1,0 +1,31 @@
+{
+ "run": "run_20261120_211708_s4_school_crossing_mcity_vla_route_all_llava-phi3",
+ "scenario": "s4_school_crossing",
+ "map": "mcity_vla",
+ "policy": "route_all",
+ "model": "llava-phi3",
+ "rate_mbit": 10,
+ "delay_ms": 10,
+ "loss_pct": 0,
+ "origin_ms": 60,
+ "forge": "",
+ "started": "20261120_211708",
+ "cov_semantic": 1.0,
+ "cov_all": 1.0,
+ "missed": [],
+ "not_reached": [],
+ "distance_m": 213.4,
+ "fetched_kb": 5463.866,
+ "kb_per_km": 25605.008830968418,
+ "fetch_latency_ms_median": 106.37366771697998,
+ "rejected_data": 0,
+ "envelope_events": {
+  "clear_hold": 2,
+  "hold": 2,
+  "none": 13,
+  "slow": 11,
+  "stale": 1,
+  "stop": 4
+ },
+ "min_obstacle_distance_m": 3.001452922821045
+}

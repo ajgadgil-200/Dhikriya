@@ -1,0 +1,32 @@
+{
+ "run": "run_20261120_201517_s4_school_crossing_mcity_vla_route_typed_llava-phi3",
+ "scenario": "s4_school_crossing",
+ "map": "mcity_vla",
+ "policy": "route_typed",
+ "model": "llava-phi3",
+ "rate_mbit": 10,
+ "delay_ms": 10,
+ "loss_pct": 0,
+ "origin_ms": 60,
+ "forge": "",
+ "started": "20261120_201517",
+ "cov_semantic": 0.5,
+ "cov_all": 0.9166666666666666,
+ "missed": [
+  "/cogndn/town/e2/crosswalk"
+ ],
+ "not_reached": [],
+ "distance_m": 219.0,
+ "fetched_kb": 2241.965,
+ "kb_per_km": 10236.731848897018,
+ "fetch_latency_ms_median": 108.36195945739746,
+ "rejected_data": 0,
+ "envelope_events": {
+  "clear_hold": 2,
+  "none": 10,
+  "slow": 9,
+  "stale": 1,
+  "stop": 2
+ },
+ "min_obstacle_distance_m": 3.0037460327148438
+}

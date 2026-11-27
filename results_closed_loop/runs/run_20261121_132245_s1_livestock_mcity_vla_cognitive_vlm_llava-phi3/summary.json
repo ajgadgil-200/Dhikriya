@@ -1,0 +1,41 @@
+{
+ "run": "run_20261121_132245_s1_livestock_mcity_vla_cognitive_vlm_llava-phi3",
+ "scenario": "s1_livestock",
+ "map": "mcity_vla",
+ "policy": "cognitive_vlm",
+ "model": "llava-phi3",
+ "rate_mbit": 10,
+ "delay_ms": 10,
+ "loss_pct": 0,
+ "origin_ms": 60,
+ "forge": "",
+ "started": "20261121_132245",
+ "cov_semantic": 1.0,
+ "cov_all": 1.0,
+ "missed": [],
+ "not_reached": [],
+ "distance_m": 207.7,
+ "fetched_kb": 3985.933,
+ "kb_per_km": 19190.59831059001,
+ "fetch_latency_ms_median": 200.90532302856445,
+ "rejected_data": 0,
+ "vla_cycles": 35,
+ "vla_valid_rate": 1.0,
+ "vla_latency_median_s": 3.6704329409999445,
+ "vla_latency_p95_s": 4.281622286999891,
+ "vla_needs_per_cycle": 5.114285714285714,
+ "vla_actions": {
+  "go_straight": 35
+ },
+ "explanations": 35,
+ "explanations_with_claims": 4,
+ "grounding_mean": 0.0,
+ "provenance_ok_rate": 1.0,
+ "ledger_intact": true,
+ "ledger_tamper_detected": true,
+ "envelope_events": {
+  "none": 1,
+  "stale": 1
+ },
+ "min_obstacle_distance_m": Infinity
+}

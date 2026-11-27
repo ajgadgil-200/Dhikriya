@@ -1,0 +1,30 @@
+{
+ "run": "run_20261120_210713_s3_closure_detour_mcity_vla_route_all_llava-phi3",
+ "scenario": "s3_closure_detour",
+ "map": "mcity_vla",
+ "policy": "route_all",
+ "model": "llava-phi3",
+ "rate_mbit": 10,
+ "delay_ms": 10,
+ "loss_pct": 0,
+ "origin_ms": 60,
+ "forge": "",
+ "started": "20261120_210713",
+ "cov_semantic": 1.0,
+ "cov_all": 1.0,
+ "missed": [],
+ "not_reached": [],
+ "distance_m": 204.4,
+ "fetched_kb": 5347.88,
+ "kb_per_km": 26161.077545417975,
+ "fetch_latency_ms_median": 202.72481441497803,
+ "rejected_data": 0,
+ "envelope_events": {
+  "clear_hold": 1,
+  "none": 2,
+  "slow": 1,
+  "stale": 1,
+  "stop": 1
+ },
+ "min_obstacle_distance_m": 6.444229602813721
+}

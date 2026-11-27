@@ -1,0 +1,34 @@
+{
+ "run": "run_20261120_195532_s2_workzone_mcity_vla_route_typed_llava-phi3",
+ "scenario": "s2_workzone",
+ "map": "mcity_vla",
+ "policy": "route_typed",
+ "model": "llava-phi3",
+ "rate_mbit": 10,
+ "delay_ms": 10,
+ "loss_pct": 0,
+ "origin_ms": 60,
+ "forge": "",
+ "started": "20261120_195532",
+ "cov_semantic": 0.0,
+ "cov_all": 0.8333333333333334,
+ "missed": [
+  "/cogndn/town/m3/workzone",
+  "/cogndn/town/m4/workzone"
+ ],
+ "not_reached": [],
+ "distance_m": 207.6,
+ "fetched_kb": 2237.967,
+ "kb_per_km": 10778.91534217119,
+ "fetch_latency_ms_median": 101.21536254882812,
+ "rejected_data": 0,
+ "envelope_events": {
+  "clear_hold": 2,
+  "hold": 1,
+  "none": 4,
+  "slow": 2,
+  "stale": 1,
+  "stop": 1
+ },
+ "min_obstacle_distance_m": 4.676633834838867
+}

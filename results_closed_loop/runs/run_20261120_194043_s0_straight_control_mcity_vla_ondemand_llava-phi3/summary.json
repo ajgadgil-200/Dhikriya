@@ -1,0 +1,41 @@
+{
+ "run": "run_20261120_194043_s0_straight_control_mcity_vla_ondemand_llava-phi3",
+ "scenario": "s0_straight_control",
+ "map": "mcity_vla",
+ "policy": "ondemand",
+ "model": "llava-phi3",
+ "rate_mbit": 10,
+ "delay_ms": 10,
+ "loss_pct": 0,
+ "origin_ms": 60,
+ "forge": "",
+ "started": "20261120_194043",
+ "cov_semantic": null,
+ "cov_all": 0.0,
+ "missed": [
+  "/cogndn/town/m1/map",
+  "/cogndn/town/m2/map",
+  "/cogndn/town/m3/map",
+  "/cogndn/town/m4/map",
+  "/cogndn/town/x1/map",
+  "/cogndn/town/e0/map",
+  "/cogndn/town/e1/map",
+  "/cogndn/town/e2/map",
+  "/cogndn/town/e3/map",
+  "/cogndn/town/e4/map"
+ ],
+ "not_reached": [],
+ "distance_m": 211.5,
+ "fetched_kb": 4937.894,
+ "kb_per_km": 23343.708692590102,
+ "fetch_latency_ms_median": 115.58294296264648,
+ "rejected_data": 0,
+ "envelope_events": {
+  "clear_hold": 5,
+  "none": 12,
+  "slow": 10,
+  "stale": 1,
+  "stop": 5
+ },
+ "min_obstacle_distance_m": 3.011239767074585
+}

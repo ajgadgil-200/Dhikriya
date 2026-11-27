@@ -1,0 +1,28 @@
+{
+ "run": "run_20261120_204725_s1_livestock_mcity_vla_route_all_llava-phi3",
+ "scenario": "s1_livestock",
+ "map": "mcity_vla",
+ "policy": "route_all",
+ "model": "llava-phi3",
+ "rate_mbit": 10,
+ "delay_ms": 10,
+ "loss_pct": 0,
+ "origin_ms": 60,
+ "forge": "",
+ "started": "20261120_204725",
+ "cov_semantic": 1.0,
+ "cov_all": 1.0,
+ "missed": [],
+ "not_reached": [],
+ "distance_m": 207.6,
+ "fetched_kb": 5344.88,
+ "kb_per_km": 25748.124491907252,
+ "fetch_latency_ms_median": 118.84307861328125,
+ "rejected_data": 0,
+ "envelope_events": {
+  "none": 2,
+  "slow": 1,
+  "stale": 1
+ },
+ "min_obstacle_distance_m": 14.875814437866211
+}
